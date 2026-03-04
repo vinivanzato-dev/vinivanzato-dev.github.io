@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prompt Manager</title>
+    <link rel="icon" href="./assets/assets/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="app">
+      <button class="icon-button open-toggle" id="btn-open">
+        <img src="./assets/assets/open.svg" alt="Fechar Menu" class="icon">
+      </button>
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <img src="./assets/assets/logo.svg" alt="Logo" class="logo">
+          <button class="btn-colapse" id="btn-collapse">
+            <img src="./assets/assets/collapse.svg" alt="Fechar Menu" class="icon">
+          </button>
+        </div>
+        <div class="sidebar-content">
+          <div class="search-container">
+            <span class="search-icon">
+              <img src="./assets/assets/search.svg" alt="Buscar" class="icon"/>
+            </span>
+            <input type="text" class="search-input" placeholder="Buscar por título" id="search-input" />
+          </div>
+          <button class="btn-new-prompt" id="btn-new">Novo Prompt</button>
+          <div class="search-divider"></div>
+        </div>
+        <div class="content-list">
+          <ul class="prompt-list" id="prompt-list">
+
+          </ul>
+        </div>
+      </aside>
+      <main class="main">
+        <main class="main">
+          <div class="prompt-edit">
+             <div class="btn-actions">
+                <button class="btn-copy btn" id="btn-copy">
+                  <img src="./assets/assets/copy.svg" alt="Copiar" class="icon"/>
+                  Copiar
+                </button>
+                <button class="btn-primary btn w-150" id="btn-save">Salvar</button>
+              </div>
+            <div class="editable-wrapper" data-placeholder="Título do Prompt" id="title-wrapper">
+              <h1 class="prompt-title" contenteditable="true" id="prompt-title"></h1>
+            </div>
+            <div class="editable-wrapper" data-placeholder="Conteúdo do Prompt" id="content-wrapper">
+            <div class="prompt-content" contenteditable="true" id="prompt-content">
+              
+            </div>
+            </div>
+          </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
